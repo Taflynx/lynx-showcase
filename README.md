@@ -32,6 +32,12 @@ Lynx is one hub for all of it. Every channel comes in through its own official c
 - **Spam goes both ways.** Reporting a sender hides it everywhere in Lynx and marks it as spam or blocks it in the original service where that service allows it.
 - **Built to be trusted.** Credentials are sealed with AES-256-GCM, every read, write and approval goes to a hash-chained audit log, sign-in uses passkeys, and the whole thing is reachable only over my private network.
 
+## Inside the console
+
+<img src="assets/console.png" alt="Mock-ups of the Lynx console with made-up data: a person's conversation across WhatsApp and email, an agent's routing table, and a flow for missed calls." width="100%">
+
+*Mock-ups with made-up names and numbers; the real console holds real conversations, so it stays private.*
+
 ## Everyday use
 
 - One console for messages, calls and recordings, with replies, voice notes and attachments, in English or Hebrew, light or dark.
