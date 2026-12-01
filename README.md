@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/lynx-hero.png" alt="Lynx: every channel in, every agent on a leash. Phone lines, Gmail, WhatsApp, Telegram and SMS go into one hub, and an MCP router decides what each agent may do." width="100%">
+  <img src="assets/lynx-hero-v2.png" alt="Lynx: every channel in, every agent on a leash. Phone lines, Gmail, WhatsApp, Telegram and SMS go into one hub, and an MCP router decides what each agent may do." width="100%">
 </p>
 
 > **This is a showcase repository.** The source code is private. This page explains what Lynx does and how it is built.
