@@ -34,7 +34,7 @@ Lynx is one hub for all of it. Every channel comes in through its own official c
 
 ## Inside the console
 
-<img src="assets/console.png" alt="Mock-ups of the Lynx console with made-up data: a person's conversation across WhatsApp and email, an agent's routing table, and a flow for missed calls." width="100%">
+<img src="assets/console-v2.png" alt="Mock-ups of the Lynx console with made-up data: a person's conversation across WhatsApp and email, an agent's routing table, and a flow for missed calls." width="100%">
 
 *Mock-ups with made-up names and numbers; the real console holds real conversations, so it stays private.*
 
